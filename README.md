@@ -140,19 +140,7 @@ The detailed document contains the end-to-end pipeline, a sequence diagram for d
 
 ---
 
-## Current scope & limitations
-
-- Shared Qwen GPU inference can queue, throttle, fail or be temporarily unavailable; no service-level guarantee is offered.
-- Speaker resemblance, accent, intonation and naturalness require human evaluation; a full automated fidelity scoring system is a roadmap direction.
-- Long-form segmentation improves resilience but may introduce expressive discontinuities.
-- Hindi/Kannada and mixed-language generation remain areas for dedicated model qualification.
-- The repository is a **public product and architecture showcase**, not the application source distribution.
-
----
-
-<div align="center">
-
-<img src="assets/prajwal-labs.svg" alt="Prajwal Labs" width="40" height="40" />
+## 
 
 **Built by Prajwal Labs**
 
