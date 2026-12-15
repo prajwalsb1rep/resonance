@@ -6,7 +6,7 @@ This document explains the **deployed v2.4.0 prototype**. It follows the origina
 
 ## Full system diagram
 
-~~~mermaid
+```mermaid
 flowchart TB
     U["User on desktop or mobile"] --> UI["Resonance Studio<br/>Vite + Tailwind CSS"]
     UI --> MODES{"Creation mode"}
@@ -37,7 +37,7 @@ flowchart TB
     MP3 --> LISTEN["Listening room<br/>MP3 download"]
     UI -.-> MOTION["Progress-driven motion layer"]
     POLL -.-> MOTION
-~~~
+```
 
 ## Generation paths
 
@@ -49,7 +49,7 @@ flowchart TB
 
 ## Reliability and recovery
 
-~~~mermaid
+```mermaid
 sequenceDiagram
     participant B as Browser
     participant V as Vercel gateway
@@ -71,7 +71,7 @@ sequenceDiagram
     end
     B->>B: Assemble audio, optionally match pace
     B->>B: Encode, play and download MP3
-~~~
+```
 
 - Detached collection and polling reduce reliance on a single uninterrupted browser connection.
 - The temporary private audio cache is for job recovery, **not** a user audio library.
