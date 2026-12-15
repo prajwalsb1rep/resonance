@@ -68,7 +68,7 @@ Transcription is automatic when needed, with optional correction. The reference-
 
 This is the architecture behind the working prototype, including the local/browser path, the Qwen cloud route, resilience mechanisms and final audio pipeline.
 
-~~~mermaid
+```mermaid
 flowchart TB
     A["User — desktop or mobile"] --> B["Resonance Studio<br/>Vite + Tailwind CSS"]
     B --> C{"Creation mode"}
@@ -109,7 +109,7 @@ flowchart TB
     class A,B,D,G,I,J,S,U,V,W browser
     class E,F,H,K,L,M,N,O,P,Q,R,T cloud
     class X,Y output
-~~~
+```
 
 **[Explore the detailed architecture and system constraints →](docs/architecture.md)**
 
